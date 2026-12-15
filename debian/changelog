@@ -1,3 +1,9 @@
+kwayland (4:6.2.3-1deepin3) unstable; urgency=medium
+
+  * Rebuild with the Qt 6.12 private module loading fix
+
+ -- lichenggang <lichenggang@uniontech.com>  Tue, 15 Dec 2026 21:44:47 +0800
+
 kwayland (4:6.2.3-1deepin2) unstable; urgency=medium
 
   * fix: opt in to Qt private module loading for Qt 6.12
